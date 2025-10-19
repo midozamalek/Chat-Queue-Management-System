@@ -1,0 +1,11 @@
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Domain\bin\Debug\net8.0\ChatQueue.Domain.deps.json
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Domain\bin\Debug\net8.0\ChatQueue.Domain.dll
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Domain\bin\Debug\net8.0\ChatQueue.Domain.pdb
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Domain\obj\Debug\net8.0\ChatQueue.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Domain\obj\Debug\net8.0\ChatQueue.Domain.AssemblyInfoInputs.cache
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Domain\obj\Debug\net8.0\ChatQueue.Domain.AssemblyInfo.cs
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Domain\obj\Debug\net8.0\ChatQueue.Domain.csproj.CoreCompileInputs.cache
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Domain\obj\Debug\net8.0\ChatQueue.Domain.dll
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Domain\obj\Debug\net8.0\refint\ChatQueue.Domain.dll
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Domain\obj\Debug\net8.0\ChatQueue.Domain.pdb
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Domain\obj\Debug\net8.0\ref\ChatQueue.Domain.dll

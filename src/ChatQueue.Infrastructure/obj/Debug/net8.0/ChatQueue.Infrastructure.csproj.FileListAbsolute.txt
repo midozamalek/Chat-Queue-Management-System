@@ -1,0 +1,17 @@
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Infrastructure\bin\Debug\net8.0\ChatQueue.Infrastructure.deps.json
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Infrastructure\bin\Debug\net8.0\ChatQueue.Infrastructure.dll
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Infrastructure\bin\Debug\net8.0\ChatQueue.Infrastructure.pdb
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Infrastructure\bin\Debug\net8.0\ChatQueue.Application.dll
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Infrastructure\bin\Debug\net8.0\ChatQueue.Domain.dll
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Infrastructure\bin\Debug\net8.0\ChatQueue.Domain.pdb
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Infrastructure\bin\Debug\net8.0\ChatQueue.Application.pdb
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Infrastructure\obj\Debug\net8.0\ChatQueue.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Infrastructure\obj\Debug\net8.0\ChatQueue.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Infrastructure\obj\Debug\net8.0\ChatQueue.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Infrastructure\obj\Debug\net8.0\ChatQueue.Infrastructure.AssemblyInfo.cs
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Infrastructure\obj\Debug\net8.0\ChatQueue.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Infrastructure\obj\Debug\net8.0\ChatQueu.914B232D.Up2Date
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Infrastructure\obj\Debug\net8.0\ChatQueue.Infrastructure.dll
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Infrastructure\obj\Debug\net8.0\refint\ChatQueue.Infrastructure.dll
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Infrastructure\obj\Debug\net8.0\ChatQueue.Infrastructure.pdb
+C:\Users\aabdelbacky\source\repos\ChatQueue.Solution\src\ChatQueue.Infrastructure\obj\Debug\net8.0\ref\ChatQueue.Infrastructure.dll
